@@ -931,21 +931,19 @@
         bigPlay.classList.add("hidden");
         stage.style.cursor = "default";
         iframe.style.display = "block";
-        const originParam = window.location.origin && window.location.origin !== "null" ? `&origin=${encodeURIComponent(window.location.origin)}` : "";
-        iframe.src = `https://www.youtube.com/embed/${encodeURIComponent(video.youtubeId)}?rel=0&playsinline=1&modestbranding=1${originParam}`;
+        iframe.src = `https://www.youtube.com/embed/${encodeURIComponent(video.youtubeId)}?rel=0&playsinline=1&modestbranding=1`;
         iframe.title = video.title;
         if (isFileProtocol) {
-          showNotice("💡 Opened via <code>file://</code> — YouTube blocks embeds from local files. Open with <strong>VS Code Live Server</strong> (<code>http://localhost</code>) or click <strong>📁 Play Local MP4</strong>.");
+          showNotice("💡 Opened via <code>file://</code> — YouTube blocks embeds from local files. Open with <strong>VS Code Live Server</strong> (<code>http://localhost</code>) or click <strong>📁 Load Real MP4</strong>.");
         } else if (video.altYoutubeId) {
-          showNotice(`ℹ️ If this upload says <em>Watch on YouTube</em>, try the <button type="button" id="kp-try-alt-yt" style="background:none;border:none;color:#ffd166;font-weight:800;text-decoration:underline;cursor:pointer;padding:0;">alternate video stream</button> or <strong>📁 Play Local MP4</strong>.`);
+          showNotice(`ℹ️ If this upload says <em>Watch on YouTube</em>, try the <button type="button" id="kp-try-alt-yt" style="background:none;border:none;color:#ffd166;font-weight:800;text-decoration:underline;cursor:pointer;padding:0;">alternate video stream</button> or <strong>📁 Load Real MP4</strong>.`);
           const altBtn = document.getElementById("kp-try-alt-yt");
           if (altBtn) altBtn.addEventListener("click", () => {
-            const originP = window.location.origin && window.location.origin !== "null" ? `&origin=${encodeURIComponent(window.location.origin)}` : "";
-            iframe.src = `https://www.youtube.com/embed/${encodeURIComponent(video.altYoutubeId)}?rel=0&playsinline=1&modestbranding=1${originP}`;
+            iframe.src = `https://www.youtube.com/embed/${encodeURIComponent(video.altYoutubeId)}?rel=0&playsinline=1&modestbranding=1`;
             toast("Switched to alternate video stream!");
           });
         } else {
-          showNotice("ℹ️ If YouTube says <em>Watch on YouTube</em>, that channel restricts embedding on external websites. Use <strong>📁 Play Local MP4</strong> to play any downloaded video right here with real audio &amp; video!");
+          showNotice("ℹ️ If YouTube says <em>Watch on YouTube</em>, that channel restricts embedding on external websites. Use <strong>📁 Load Real MP4</strong> to play any downloaded video right here with real audio &amp; video!");
         }
         ytTimer = setInterval(() => {
           if (mode !== "youtube" || document.hidden) return;
