@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" fill="none">
+  <rect width="480" height="270" fill="url(#tl4)"/>
+  <circle cx="110" cy="200" r="65" fill="#15803D"/>
+  <circle cx="385" cy="210" r="78" fill="#166534"/>
+  <!-- Mango + Parrot -->
+  <ellipse cx="322" cy="146" rx="44" ry="52" transform="rotate(18 322 146)" fill="#FACC15" stroke="#1F2937" stroke-width="4"/>
+  <ellipse cx="308" cy="134" rx="14" ry="22" transform="rotate(18 308 134)" fill="#FEF08A"/>
+  <g transform="translate(120 74)">
+    <ellipse cx="58" cy="74" rx="40" ry="48" fill="#10B981" stroke="#1F2937" stroke-width="4"/>
+    <circle cx="58" cy="34" r="26" fill="#059669" stroke="#1F2937" stroke-width="4"/>
+    <path d="M84 32C104 34 106 52 86 50Z" fill="#FF6B6B" stroke="#1F2937" stroke-width="3"/>
+    <circle cx="66" cy="28" r="5" fill="#1F2937"/><circle cx="68" cy="26" r="2" fill="#FFF"/>
+  </g>
+  <rect x="20" y="18" width="144" height="28" rx="14" fill="#EA580C"/>
+  <text x="92" y="36" text-anchor="middle" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#FFF">TELUGU RHYMES</text>
+  <defs><linearGradient id="tl4" x1="0" y1="0" x2="480" y2="270"><stop stop-color="#4ADE80"/><stop offset="1" stop-color="#14B8A6"/></linearGradient></defs>
+</svg>

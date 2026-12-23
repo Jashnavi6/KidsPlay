@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" fill="none">
+  <rect width="480" height="270" fill="url(#cm1)"/>
+  <circle cx="400" cy="64" r="38" fill="#FFD166"/>
+  <rect x="0" y="218" width="480" height="52" fill="#475569"/>
+  <line x1="20" y1="244" x2="70" y2="244" stroke="#FFD166" stroke-width="6" stroke-linecap="round"/>
+  <line x1="120" y1="244" x2="170" y2="244" stroke="#FFD166" stroke-width="6" stroke-linecap="round"/>
+  <line x1="220" y1="244" x2="270" y2="244" stroke="#FFD166" stroke-width="6" stroke-linecap="round"/>
+  <line x1="320" y1="244" x2="370" y2="244" stroke="#FFD166" stroke-width="6" stroke-linecap="round"/>
+  <!-- Smiling Yellow Bus -->
+  <rect x="92" y="96" width="296" height="118" rx="24" fill="#FFD166" stroke="#1F2937" stroke-width="4"/>
+  <rect x="112" y="114" width="52" height="44" rx="10" fill="#7DD3FC" stroke="#1F2937" stroke-width="3"/>
+  <rect x="176" y="114" width="52" height="44" rx="10" fill="#7DD3FC" stroke="#1F2937" stroke-width="3"/>
+  <rect x="240" y="114" width="52" height="44" rx="10" fill="#7DD3FC" stroke="#1F2937" stroke-width="3"/>
+  <rect x="304" y="114" width="66" height="44" rx="10" fill="#7DD3FC" stroke="#1F2937" stroke-width="3"/>
+  <rect x="92" y="172" width="296" height="12" fill="#FF9F43"/>
+  <circle cx="152" cy="214" r="24" fill="#1F2937"/><circle cx="152" cy="214" r="10" fill="#E2E8F0"/>
+  <circle cx="328" cy="214" r="24" fill="#1F2937"/><circle cx="328" cy="214" r="10" fill="#E2E8F0"/>
+  <rect x="20" y="18" width="136" height="28" rx="14" fill="#16A34A"/>
+  <text x="88" y="36" text-anchor="middle" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#FFF">COCOMELON</text>
+  <defs><linearGradient id="cm1" x1="0" y1="0" x2="0" y2="270"><stop stop-color="#38BDF8"/><stop offset="1" stop-color="#BAE6FD"/></linearGradient></defs>
+</svg>

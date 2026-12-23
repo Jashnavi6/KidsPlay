@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>Watch Video — KidPlay</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/images/mascot.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body data-page="video-player" data-root="../">
+    <header class="kp-header" id="kp-header"></header>
+    <div class="kp-layout">
+      <aside class="kp-sidebar" id="kp-sidebar" aria-label="Main navigation"></aside>
+      <main class="kp-main" id="kp-player-root">
+        <div class="kp-player-layout" id="kp-player-layout">
+          <div>
+            <div class="kp-player-shell">
+              <div class="kp-player-stage" id="kp-player-stage" aria-label="Video player stage">
+                <iframe
+                  id="kp-player-iframe"
+                  class="kp-player-iframe"
+                  title="KidPlay Video"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowfullscreen
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  style="display:none;"
+                ></iframe>
+                <video
+                  id="kp-player-local-video"
+                  class="kp-player-local-video"
+                  controls
+                  playsinline
+                  style="display:none;"
+                ></video>
+                <canvas class="kp-player-canvas" id="kp-player-canvas" width="960" height="540"></canvas>
+                <div class="kp-player-bigplay" id="kp-player-bigplay"><button type="button" aria-label="Play video">▶</button></div>
+              </div>
+              <div class="kp-mode-bar" id="kp-mode-bar" style="display:none;">
+                <div class="kp-mode-pills">
+                  <button type="button" class="kp-mode-btn" id="kp-mode-mp4" style="display:none;">🎬 Real MP4 Video</button>
+                  <button type="button" class="kp-mode-btn" id="kp-mode-yt">📺 YouTube</button>
+                  <label class="kp-mode-btn kp-file-btn" title="Attach your own real MP3/M4A/OGG audio file to play with the cartoon animation">
+                    🎧 Load Real MP3
+                    <input type="file" id="kp-local-audio-input" accept="audio/*" hidden />
+                  </label>
+                  <label class="kp-mode-btn kp-file-btn" title="Play a real MP4/WebM video file right inside KidPlay">
+                    📁 Load Real MP4
+                    <input type="file" id="kp-local-mp4-input" accept="video/mp4,video/webm,video/*" hidden />
+                  </label>
+                  <button type="button" class="kp-mode-btn" id="kp-mode-canvas">🎨 Cartoon View</button>
+                </div>
+                <a class="kp-yt-link" id="kp-yt-external" href="#" target="_blank" rel="noopener noreferrer">↗ YouTube</a>
+              </div>
+              <audio id="kp-custom-audio" preload="auto" controls style="display:none;width:100%;background:#111827;"></audio>
+              <div class="kp-player-notice" id="kp-player-notice" style="display:none;"></div>
+              <div class="kp-player-controls" id="kp-player-controls">
+                <input type="range" class="kp-scrub-bar" id="kp-scrub-bar" min="0" max="100" step="1" value="0" aria-label="Seek video progress" />
+                <div class="kp-controls-row">
+                  <div class="kp-controls-left">
+                    <button type="button" class="kp-ctrl-btn" id="kp-ctrl-play">▶ Play</button>
+                    <button type="button" class="kp-ctrl-btn" id="kp-ctrl-mute" title="Toggle sound">🔊</button>
+                    <input type="range" class="kp-vol-bar" id="kp-vol-bar" min="0" max="1" step="0.05" value="1" aria-label="Volume" />
+                    <span class="kp-time-text" id="kp-time-label">00:00 / 00:00</span>
+                  </div>
+                  <div class="kp-controls-right">
+                    <button type="button" class="kp-ctrl-btn" id="kp-ctrl-speed" title="Playback speed">1x</button>
+                    <button type="button" class="kp-ctrl-btn" id="kp-ctrl-theater" title="Theater mode">▭</button>
+                    <button type="button" class="kp-ctrl-btn" id="kp-ctrl-full" title="Fullscreen">⛶</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <section class="kp-player-meta">
+              <h1 id="kp-vp-title">Loading video...</h1>
+              <div class="kp-player-subrow">
+                <div class="kp-player-tags" id="kp-vp-meta"></div>
+                <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                  <button type="button" class="kp-btn kp-btn-ghost kp-btn-sm" id="kp-vp-fav">🤍 Favourite</button>
+                  <button type="button" class="kp-btn kp-btn-purple kp-btn-sm" id="kp-vp-pl">＋ Playlist</button>
+                </div>
+              </div>
+              <p class="kp-player-desc" id="kp-vp-desc"></p>
+            </section>
+            <section class="kp-learn-grid">
+              <div class="kp-fact-card"><h3>💡 Did You Know?</h3><p id="kp-vp-fact" style="font-weight:700;font-size:0.95rem;"></p></div>
+              <div class="kp-quiz-card" id="kp-vp-quiz"></div>
+            </section>
+          </div>
+          <aside class="kp-player-side">
+            <div class="kp-side-box"><h3><span>📖 Chapters</span></h3><div id="kp-vp-chapters"></div></div>
+            <div class="kp-side-box"><h3><span id="kp-upnext-heading">Up Next</span></h3><div id="kp-vp-upnext"></div></div>
+          </aside>
+        </div>
+        <footer class="kp-footer">Tip: Press <strong>Spacebar</strong> to pause or resume anytime!</footer>
+      </main>
+    </div>
+    <nav class="kp-mobile-nav" id="kp-mobile-nav" aria-label="Mobile navigation"></nav>
+    <script src="../js/videos.js"></script>
+    <script src="../js/favourites.js"></script>
+    <script src="../js/search.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

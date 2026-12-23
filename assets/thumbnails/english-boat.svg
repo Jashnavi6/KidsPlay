@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" fill="none">
+  <rect width="480" height="270" fill="url(#bt1)"/>
+  <circle cx="385" cy="72" r="38" fill="#FFD166"/>
+  <!-- Cute rowboat on stream -->
+  <path d="M126 168H354L322 214H158L126 168Z" fill="#D97706" stroke="#1F2937" stroke-width="4"/>
+  <line x1="210" y1="168" x2="210" y2="118" stroke="#1F2937" stroke-width="6"/>
+  <polygon points="210,118 286,154 210,158" fill="#FF6B6B" stroke="#1F2937" stroke-width="3.5"/>
+  <path d="M0 212Q80 192 160 212T320 212T480 212V270H0V212Z" fill="#0284C7"/>
+  <rect x="20" y="18" width="144" height="28" rx="14" fill="#7C3AED"/>
+  <text x="92" y="36" text-anchor="middle" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#FFF">ENGLISH RHYMES</text>
+  <defs><linearGradient id="bt1" x1="0" y1="0" x2="0" y2="270"><stop stop-color="#38BDF8"/><stop offset="1" stop-color="#BAE6FD"/></linearGradient></defs>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 52" fill="none" role="img" aria-label="KidPlay Logo">
+  <rect x="2" y="4" width="44" height="44" rx="14" fill="url(#kp-grad)" />
+  <rect x="2" y="4" width="44" height="40" rx="14" fill="url(#kp-grad-top)" opacity="0.25" />
+  <path d="M19 16.5C19 14.95 20.69 13.99 22.02 14.78L33.4 21.53C34.71 22.31 34.71 24.2 33.4 24.98L22.02 31.73C20.69 32.52 19 31.56 19 30.01V16.5Z" fill="#FFFFFF" />
+  <circle cx="38" cy="11" r="5" fill="#FFD166" stroke="#FFFFFF" stroke-width="2" />
+  <text x="58" y="34" font-family="Fredoka, Nunito, 'Comic Sans MS', 'Segoe UI Rounded', sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5" fill="#1F2937">
+    Kid<tspan fill="#FF6B6B">Play</tspan>
+  </text>
+  <rect x="165" y="14" width="38" height="17" rx="8.5" fill="#E6FBF8" />
+  <text x="184" y="26" text-anchor="middle" font-family="Nunito, 'Segoe UI', sans-serif" font-size="9.5" font-weight="800" fill="#12877C">KIDS</text>
+  <defs>
+    <linearGradient id="kp-grad" x1="2" y1="4" x2="46" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF6B6B" />
+      <stop offset="0.55" stop-color="#FF9F43" />
+      <stop offset="1" stop-color="#FFD166" />
+    </linearGradient>
+    <linearGradient id="kp-grad-top" x1="24" y1="4" x2="24" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" />
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" fill="none">
+  <rect width="480" height="270" fill="url(#cm3)"/>
+  <path d="M0 214Q120 186 240 214T480 206V270H0V214Z" fill="#0369A1"/>
+  <circle cx="120" cy="96" r="9" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="390" cy="76" r="12" fill="#FFFFFF" opacity="0.5"/>
+  <!-- Cute Baby Shark -->
+  <g transform="translate(130 92)">
+    <path d="M18 68C48 16 144 6 196 58C208 68 208 82 196 92C146 130 48 118 18 68Z" fill="#FFD166" stroke="#1F2937" stroke-width="4"/>
+    <path d="M108 18L134 -22L152 24Z" fill="#FFD166" stroke="#1F2937" stroke-width="3.5"/>
+    <path d="M192 74L236 42L224 74L236 106L192 78Z" fill="#FFD166" stroke="#1F2937" stroke-width="3.5"/>
+    <path d="M68 88C98 110 156 106 184 82C150 92 98 92 68 88Z" fill="#FFFFFF"/>
+    <circle cx="72" cy="58" r="7" fill="#1F2937"/><circle cx="74" cy="55" r="2.5" fill="#FFF"/>
+    <path d="M56 80Q74 90 92 80" stroke="#1F2937" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <rect x="20" y="18" width="136" height="28" rx="14" fill="#16A34A"/>
+  <text x="88" y="36" text-anchor="middle" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#FFF">COCOMELON</text>
+  <defs><linearGradient id="cm3" x1="0" y1="0" x2="0" y2="270"><stop stop-color="#0EA5E9"/><stop offset="1" stop-color="#0284C7"/></linearGradient></defs>
+</svg>

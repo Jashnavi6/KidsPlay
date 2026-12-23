@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" fill="none">
+  <rect width="480" height="270" fill="url(#tl3)"/>
+  <path d="M0 212Q160 184 320 214T480 200V270H0V212Z" fill="#16A34A"/>
+  <circle cx="385" cy="70" r="38" fill="#FFD166"/>
+  <!-- Cute Toy Horse (Chal Chal Gurram) -->
+  <g transform="translate(150 96)">
+    <rect x="34" y="54" width="110" height="58" rx="28" fill="#D97706" stroke="#1F2937" stroke-width="4"/>
+    <rect x="112" y="14" width="38" height="62" rx="18" fill="#D97706" stroke="#1F2937" stroke-width="4" transform="rotate(-12 130 45)"/>
+    <ellipse cx="152" cy="24" rx="26" ry="18" fill="#D97706" stroke="#1F2937" stroke-width="4"/>
+    <circle cx="156" cy="20" r="4" fill="#1F2937"/>
+    <rect x="52" y="102" width="16" height="44" rx="8" fill="#B45309" stroke="#1F2937" stroke-width="3.5"/>
+    <rect x="116" y="102" width="16" height="44" rx="8" fill="#B45309" stroke="#1F2937" stroke-width="3.5"/>
+    <path d="M36 74Q4 68 8 106" stroke="#78350F" stroke-width="10" stroke-linecap="round"/>
+    <rect x="66" y="54" width="44" height="20" rx="8" fill="#FF6B6B" stroke="#1F2937" stroke-width="3"/>
+  </g>
+  <rect x="20" y="18" width="144" height="28" rx="14" fill="#EA580C"/>
+  <text x="92" y="36" text-anchor="middle" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#FFF">TELUGU RHYMES</text>
+  <defs><linearGradient id="tl3" x1="0" y1="0" x2="480" y2="270"><stop stop-color="#FDE68A"/><stop offset="1" stop-color="#FB923C"/></linearGradient></defs>
+</svg>

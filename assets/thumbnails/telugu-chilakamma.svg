@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" fill="none">
+  <rect width="480" height="270" fill="url(#tl1)"/>
+  <!-- Branch -->
+  <path d="M0 198Q180 176 340 198T480 186" stroke="#78350F" stroke-width="18" stroke-linecap="round"/>
+  <!-- Cute Green Parrot (Chitti Chilakamma) -->
+  <g transform="translate(178 62)">
+    <ellipse cx="62" cy="78" rx="42" ry="52" fill="#22C55E" stroke="#1F2937" stroke-width="4"/>
+    <ellipse cx="78" cy="82" rx="22" ry="34" fill="#86EFAC"/>
+    <circle cx="56" cy="36" r="28" fill="#16A34A" stroke="#1F2937" stroke-width="4"/>
+    <path d="M30 34C10 36 8 54 26 52Z" fill="#FF6B6B" stroke="#1F2937" stroke-width="3"/>
+    <circle cx="48" cy="30" r="5" fill="#1F2937"/><circle cx="50" cy="28" r="2" fill="#FFF"/>
+    <path d="M62 126L50 156L92 162L74 126Z" fill="#EF4444" stroke="#1F2937" stroke-width="3"/>
+  </g>
+  <circle cx="96" cy="96" r="14" fill="#FFD166" opacity="0.85"/>
+  <circle cx="386" cy="82" r="18" fill="#FF9F43" opacity="0.75"/>
+  <rect x="20" y="18" width="144" height="28" rx="14" fill="#EA580C"/>
+  <text x="92" y="36" text-anchor="middle" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#FFF">TELUGU RHYMES</text>
+  <defs><linearGradient id="tl1" x1="0" y1="0" x2="480" y2="270"><stop stop-color="#FEF08A"/><stop offset="1" stop-color="#FDBA74"/></linearGradient></defs>
+</svg>

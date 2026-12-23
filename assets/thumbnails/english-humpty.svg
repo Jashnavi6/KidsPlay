@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" fill="none">
+  <rect width="480" height="270" fill="url(#hd1)"/>
+  <!-- Brick wall -->
+  <rect x="0" y="184" width="480" height="86" fill="#B45309"/>
+  <line x1="0" y1="212" x2="480" y2="212" stroke="#78350F" stroke-width="4"/>
+  <line x1="0" y1="242" x2="480" y2="242" stroke="#78350F" stroke-width="4"/>
+  <!-- Cute Humpty Dumpty -->
+  <g transform="translate(188 76)">
+    <ellipse cx="52" cy="64" rx="44" ry="56" fill="#FFF7ED" stroke="#1F2937" stroke-width="4"/>
+    <rect x="14" y="76" width="76" height="28" rx="8" fill="#FF6B6B" stroke="#1F2937" stroke-width="3"/>
+    <circle cx="38" cy="48" r="5" fill="#1F2937"/><circle cx="66" cy="48" r="5" fill="#1F2937"/>
+    <path d="M38 64Q52 76 66 64" stroke="#1F2937" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <rect x="20" y="18" width="144" height="28" rx="14" fill="#7C3AED"/>
+  <text x="92" y="36" text-anchor="middle" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#FFF">ENGLISH RHYMES</text>
+  <defs><linearGradient id="hd1" x1="0" y1="0" x2="0" y2="270"><stop stop-color="#60A5FA"/><stop offset="1" stop-color="#DBEAFE"/></linearGradient></defs>
+</svg>

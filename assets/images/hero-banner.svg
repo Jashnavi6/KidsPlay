@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" fill="none" role="img" aria-label="KidPlay illustrated adventure banner">
+  <rect width="640" height="340" rx="28" fill="url(#hb-bg)" />
+  <circle cx="535" cy="75" r="52" fill="#FFD166" opacity="0.92" />
+  <circle cx="535" cy="75" r="68" fill="#FFD166" opacity="0.22" />
+  <g opacity="0.9">
+    <ellipse cx="110" cy="86" rx="46" ry="20" fill="#FFFFFF" />
+    <circle cx="92" cy="72" r="22" fill="#FFFFFF" />
+    <circle cx="122" cy="70" r="25" fill="#FFFFFF" />
+    <ellipse cx="420" cy="64" rx="34" ry="14" fill="#FFFFFF" />
+    <circle cx="410" cy="54" r="16" fill="#FFFFFF" />
+    <circle cx="430" cy="54" r="18" fill="#FFFFFF" />
+  </g>
+  <path d="M0 262C95 220 190 282 300 245C410 208 525 222 640 250V340H0V262Z" fill="#06D6A0" />
+  <path d="M0 288C130 246 250 308 395 270C495 244 570 262 640 280V340H0V288Z" fill="#2EC4B6" />
+  <g transform="translate(360 95) rotate(-26)">
+    <path d="M35 0C55 24 62 66 56 104H14C8 66 15 24 35 0Z" fill="#FFFFFF" stroke="#1F2937" stroke-width="4" />
+    <path d="M35 0C45 13 51 28 54 42H16C19 28 25 13 35 0Z" fill="#FF6B6B" stroke="#1F2937" stroke-width="4" />
+    <circle cx="35" cy="62" r="11" fill="#7B61FF" stroke="#1F2937" stroke-width="3.5" />
+    <circle cx="32" cy="59" r="3" fill="#FFFFFF" />
+    <path d="M14 78L0 106L16 102Z" fill="#FFD166" stroke="#1F2937" stroke-width="3.5" />
+    <path d="M56 78L70 106L54 102Z" fill="#FFD166" stroke="#1F2937" stroke-width="3.5" />
+    <path d="M24 104C22 126 35 142 35 142C35 142 48 126 46 104H24Z" fill="#FF9F43" />
+    <path d="M29 104C28 118 35 128 35 128C35 128 42 118 41 104H29Z" fill="#FFD166" />
+  </g>
+  <path d="M265 82L270 94L283 95L273 103L276 116L265 109L254 116L257 103L247 95L260 94L265 82Z" fill="#FFD166" />
+  <circle cx="315" cy="54" r="5" fill="#FFFFFF" />
+  <circle cx="492" cy="148" r="6" fill="#FFFFFF" opacity="0.85" />
+  <circle cx="215" cy="142" r="4.5" fill="#FFD166" />
+  <g transform="translate(495 190)">
+    <circle cx="36" cy="36" r="28" fill="#7B61FF" stroke="#1F2937" stroke-width="3.5" />
+    <ellipse cx="36" cy="36" rx="46" ry="11" stroke="#FFD166" stroke-width="6" transform="rotate(-14 36 36)" />
+  </g>
+  <defs>
+    <linearGradient id="hb-bg" x1="0" y1="0" x2="640" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4CC9F0" />
+      <stop offset="0.6" stop-color="#7B61FF" />
+      <stop offset="1" stop-color="#FF6B6B" />
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore Categories — KidPlay</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/images/mascot.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body data-page="categories" data-root="../">
+    <header class="kp-header" id="kp-header"></header>
+    <div class="kp-layout">
+      <aside class="kp-sidebar" id="kp-sidebar" aria-label="Main navigation"></aside>
+      <main class="kp-main">
+        <div class="kp-page-head">
+          <div>
+            <h1>🧭 Explore Categories</h1>
+            <p id="kp-cat-summary">Pick a topic or filter by age group to discover something awesome!</p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <select id="kp-filter-age" class="kp-select" aria-label="Filter by age group">
+              <option value="all">All Ages</option>
+              <option value="3-5">Ages 3–5</option>
+              <option value="6-8">Ages 6–8</option>
+              <option value="9-12">Ages 9–12</option>
+            </select>
+            <select id="kp-filter-sort" class="kp-select" aria-label="Sort videos">
+              <option value="popular">Most Popular</option>
+              <option value="newest">Newest First</option>
+              <option value="shortest">Shortest First</option>
+              <option value="title">Title (A–Z)</option>
+            </select>
+          </div>
+        </div>
+        <div class="kp-toolbar"><div class="kp-chip-row" id="kp-cat-chips"></div></div>
+        <div class="kp-grid" id="kp-cat-results"></div>
+        <footer class="kp-footer">KidPlay • Every video respects your Parent Zone age &amp; topic filters.</footer>
+      </main>
+    </div>
+    <nav class="kp-mobile-nav" id="kp-mobile-nav" aria-label="Mobile navigation"></nav>
+    <script src="../js/videos.js"></script>
+    <script src="../js/favourites.js"></script>
+    <script src="../js/search.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" fill="none">
+  <rect width="480" height="270" fill="url(#en1)"/>
+  <circle cx="80" cy="68" r="3" fill="#fff"/><circle cx="145" cy="40" r="3" fill="#FDE68A"/>
+  <circle cx="385" cy="60" r="3" fill="#fff"/><circle cx="420" cy="128" r="3" fill="#FDE68A"/>
+  <!-- Big Smiling Twinkle Star -->
+  <path d="M240 46L266 106L330 112L281 154L296 218L240 184L184 218L199 154L150 112L214 106L240 46Z" fill="#FFD166" stroke="#1F2937" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="222" cy="132" r="5" fill="#1F2937"/><circle cx="258" cy="132" r="5" fill="#1F2937"/>
+  <path d="M226 150Q240 164 254 150" stroke="#1F2937" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="20" y="18" width="144" height="28" rx="14" fill="#7C3AED"/>
+  <text x="92" y="36" text-anchor="middle" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#FFF">ENGLISH RHYMES</text>
+  <defs><linearGradient id="en1" x1="0" y1="0" x2="480" y2="270"><stop stop-color="#1E1B4B"/><stop offset="1" stop-color="#6D28D9"/></linearGradient></defs>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" fill="none">
+  <rect width="480" height="270" fill="url(#g4)"/>
+  <circle cx="96" cy="215" r="70" fill="#059669"/>
+  <circle cx="400" cy="220" r="85" fill="#047857"/>
+  <circle cx="240" cy="140" r="72" fill="#FFD166" opacity="0.92"/>
+  <g fill="#FFFFFF" stroke="#1F2937" stroke-width="3">
+    <ellipse cx="145" cy="150" rx="16" ry="12" transform="rotate(-20 145 150)"/>
+    <path d="M159 146V78l48-14v68" fill="none" stroke-width="8" stroke-linecap="round"/>
+    <ellipse cx="193" cy="136" rx="16" ry="12" transform="rotate(-20 193 136)"/>
+    <ellipse cx="322" cy="128" rx="14" ry="10" transform="rotate(-20 322 128)"/>
+    <path d="M334 124V66l26 8" fill="none" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <rect x="196" y="192" width="88" height="36" rx="18" fill="#FF6B6B" stroke="#1F2937" stroke-width="3"/>
+  <circle cx="222" cy="210" r="6" fill="#FFD166"/><circle cx="258" cy="210" r="6" fill="#FFD166"/>
+  <rect x="20" y="20" width="128" height="28" rx="14" fill="rgba(255,255,255,0.92)"/>
+  <text x="84" y="38" text-anchor="middle" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#047857">MUSIC &amp; DANCE</text>
+  <defs><linearGradient id="g4" x1="0" y1="0" x2="480" y2="270"><stop stop-color="#06D6A0"/><stop offset="1" stop-color="#2EC4B6"/></linearGradient></defs>
+</svg>

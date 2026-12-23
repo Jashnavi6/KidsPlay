@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Playlists — KidPlay</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/images/mascot.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body data-page="playlists" data-root="../">
+    <header class="kp-header" id="kp-header"></header>
+    <div class="kp-layout">
+      <aside class="kp-sidebar" id="kp-sidebar" aria-label="Main navigation"></aside>
+      <main class="kp-main">
+        <div class="kp-page-head">
+          <div>
+            <h1>📚 My Playlists</h1>
+            <p>Organize bedtime stories, rainy-day crafts, and space trips into custom collections.</p>
+          </div>
+          <button type="button" class="kp-btn kp-btn-purple" id="kp-new-playlist-btn">＋ New Playlist</button>
+        </div>
+        <section class="kp-playlist-grid" id="kp-playlist-grid"></section>
+        <section class="kp-section" id="kp-playlist-detail"></section>
+        <footer class="kp-footer">Playlists are stored safely right on this device in your browser.</footer>
+      </main>
+    </div>
+    <nav class="kp-mobile-nav" id="kp-mobile-nav" aria-label="Mobile navigation"></nav>
+    <script src="../js/videos.js"></script>
+    <script src="../js/favourites.js"></script>
+    <script src="../js/search.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

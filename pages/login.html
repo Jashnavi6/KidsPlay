@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In — KidPlay</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/images/mascot.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body class="login-page" data-page="login" data-root="../">
+    <main class="kp-login-shell">
+      <div class="kp-login-card">
+        <!-- Left Fun Illustration Panel -->
+        <aside class="kp-login-art">
+          <a href="../index.html" class="kp-login-logo" aria-label="Back to KidPlay Home">
+            <img src="../assets/images/logo.svg" alt="KidPlay Logo" />
+          </a>
+          <img src="../assets/images/mascot.svg" alt="Pip the KidPlay Mascot" class="kp-login-mascot" />
+          <h1>Welcome Back, Explorer!</h1>
+          <p>Sign in to save favourite rhymes, build playlists, track screen time, and keep your adventures kid-safe.</p>
+          <ul class="kp-login-perks">
+            <li>🍉 CoComelon, Telugu &amp; English rhymes</li>
+            <li>❤️ Saved favourites &amp; custom playlists</li>
+            <li>🛡️ Parent-controlled safe screen timer</li>
+          </ul>
+          <a href="../index.html" class="kp-btn kp-btn-ghost kp-btn-sm" style="margin-top:auto;">← Continue as Guest</a>
+        </aside>
+
+        <!-- Right Auth Panel -->
+        <section class="kp-login-form-side">
+          <!-- Signed-in Banner (shown when already logged in) -->
+          <div id="kp-login-active-box" class="kp-login-active" style="display:none;"></div>
+
+          <!-- Quick Kid Profile Switcher -->
+          <div class="kp-profile-section">
+            <span class="kp-login-label">Quick Kid Profiles (Tap to Watch!)</span>
+            <div class="kp-profile-grid" id="kp-profile-grid"></div>
+          </div>
+
+          <div class="kp-login-divider"><span>or sign in with email</span></div>
+
+          <!-- Tabs -->
+          <div class="kp-auth-tabs" role="tablist">
+            <button type="button" class="kp-auth-tab active" data-auth-tab="signin" role="tab" aria-selected="true">Sign In</button>
+            <button type="button" class="kp-auth-tab" data-auth-tab="signup" role="tab" aria-selected="false">Create Account</button>
+          </div>
+
+          <div class="kp-auth-msg" id="kp-auth-msg" role="alert"></div>
+
+          <!-- Sign In Form -->
+          <form id="kp-signin-form" class="kp-auth-form">
+            <div class="kp-field">
+              <label for="kp-login-email">Email Address</label>
+              <input id="kp-login-email" class="kp-input" type="email" placeholder="parent@kidplay.app" required autocomplete="email" />
+            </div>
+            <div class="kp-field">
+              <label for="kp-login-password">Password</label>
+              <div class="kp-pass-wrap">
+                <input id="kp-login-password" class="kp-input" type="password" placeholder="Enter your password" required autocomplete="current-password" />
+                <button type="button" class="kp-pass-toggle" data-toggle-pass="kp-login-password" aria-label="Show password">👁</button>
+              </div>
+            </div>
+            <div class="kp-login-hint">
+              Demo Parent Login: <strong>parent@kidplay.app</strong> / <strong>kidplay123</strong>
+            </div>
+            <button type="submit" class="kp-btn kp-btn-purple" style="width:100%;">🚀 Sign In to KidPlay</button>
+          </form>
+
+          <!-- Create Account / Kid Profile Form -->
+          <form id="kp-signup-form" class="kp-auth-form" style="display:none;">
+            <div class="kp-field">
+              <label for="kp-reg-name">Child or Parent Name</label>
+              <input id="kp-reg-name" class="kp-input" type="text" placeholder="e.g. Aarav or Mom" required maxlength="28" />
+            </div>
+            <div class="kp-field">
+              <label for="kp-reg-email">Email Address</label>
+              <input id="kp-reg-email" class="kp-input" type="email" placeholder="you@example.com" required autocomplete="email" />
+            </div>
+            <div class="kp-field">
+              <label for="kp-reg-password">Create Password (min 4 chars)</label>
+              <div class="kp-pass-wrap">
+                <input id="kp-reg-password" class="kp-input" type="password" placeholder="Choose a password" required minlength="4" autocomplete="new-password" />
+                <button type="button" class="kp-pass-toggle" data-toggle-pass="kp-reg-password" aria-label="Show password">👁</button>
+              </div>
+            </div>
+            <div class="kp-reg-row">
+              <div class="kp-field" style="flex:1;">
+                <label for="kp-reg-role">Account Type</label>
+                <select id="kp-reg-role" class="kp-input">
+                  <option value="kid">Kid Profile</option>
+                  <option value="parent">Parent Account</option>
+                </select>
+              </div>
+              <div class="kp-field" style="flex:1;">
+                <label for="kp-reg-age">Age Group</label>
+                <select id="kp-reg-age" class="kp-input">
+                  <option value="3-5">Ages 3–5</option>
+                  <option value="6-8">Ages 6–8</option>
+                  <option value="9-12">Ages 9–12</option>
+                  <option value="all">All Ages</option>
+                </select>
+              </div>
+            </div>
+            <div class="kp-field">
+              <label>Pick Your Avatar</label>
+              <div class="kp-emoji-picks" id="kp-reg-avatars">
+                <button type="button" class="kp-emoji-pick selected" data-av="🚀">🚀</button>
+                <button type="button" class="kp-emoji-pick" data-av="🦁">🦁</button>
+                <button type="button" class="kp-emoji-pick" data-av="🦋">🦋</button>
+                <button type="button" class="kp-emoji-pick" data-av="🐼">🐼</button>
+                <button type="button" class="kp-emoji-pick" data-av="🦄">🦄</button>
+                <button type="button" class="kp-emoji-pick" data-av="🐬">🐬</button>
+                <button type="button" class="kp-emoji-pick" data-av="⭐">⭐</button>
+              </div>
+            </div>
+            <button type="submit" class="kp-btn kp-btn-primary" style="width:100%;">✨ Create My KidPlay Account</button>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <script src="../js/videos.js"></script>
+    <script src="../js/favourites.js"></script>
+    <script src="../js/search.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

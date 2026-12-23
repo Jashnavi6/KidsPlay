@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" fill="none">
+  <rect width="480" height="270" fill="url(#cm4)"/>
+  <g transform="translate(66 86)">
+    <rect x="0" y="0" width="96" height="96" rx="22" fill="#FF6B6B" stroke="#1F2937" stroke-width="4"/>
+    <text x="48" y="66" text-anchor="middle" font-family="Fredoka,Nunito,sans-serif" font-size="56" font-weight="800" fill="#FFF">A</text>
+  </g>
+  <g transform="translate(192 66)">
+    <rect x="0" y="0" width="96" height="96" rx="22" fill="#FFD166" stroke="#1F2937" stroke-width="4"/>
+    <text x="48" y="66" text-anchor="middle" font-family="Fredoka,Nunito,sans-serif" font-size="56" font-weight="800" fill="#1F2937">B</text>
+  </g>
+  <g transform="translate(318 86)">
+    <rect x="0" y="0" width="96" height="96" rx="22" fill="#06D6A0" stroke="#1F2937" stroke-width="4"/>
+    <text x="48" y="66" text-anchor="middle" font-family="Fredoka,Nunito,sans-serif" font-size="56" font-weight="800" fill="#FFF">C</text>
+  </g>
+  <circle cx="120" cy="48" r="7" fill="#FFD166"/><circle cx="380" cy="46" r="8" fill="#FFFFFF"/>
+  <rect x="20" y="18" width="136" height="28" rx="14" fill="#16A34A"/>
+  <text x="88" y="36" text-anchor="middle" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#FFF">COCOMELON</text>
+  <defs><linearGradient id="cm4" x1="0" y1="0" x2="480" y2="270"><stop stop-color="#4ADE80"/><stop offset="1" stop-color="#22C55E"/></linearGradient></defs>
+</svg>

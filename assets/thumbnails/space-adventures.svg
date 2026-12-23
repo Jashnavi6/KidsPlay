@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" fill="none">
+  <rect width="480" height="270" fill="url(#g1)"/>
+  <circle cx="90" cy="70" r="2.5" fill="#fff"/><circle cx="150" cy="40" r="3" fill="#FFD166"/>
+  <circle cx="380" cy="52" r="2.5" fill="#fff"/><circle cx="420" cy="110" r="3" fill="#FFD166"/>
+  <circle cx="62" cy="190" r="3" fill="#4CC9F0"/><circle cx="290" cy="36" r="2" fill="#fff"/>
+  <circle cx="350" cy="170" r="54" fill="#FF6B6B"/>
+  <circle cx="332" cy="154" r="10" fill="#E05252"/><circle cx="372" cy="184" r="14" fill="#E05252"/>
+  <ellipse cx="350" cy="170" rx="84" ry="18" stroke="#FFD166" stroke-width="8" transform="rotate(-18 350 170)"/>
+  <g transform="translate(155 68) rotate(22)">
+    <path d="M28 0C44 20 50 56 45 86H11C6 56 12 20 28 0Z" fill="#FFF" stroke="#1F2937" stroke-width="3.5"/>
+    <path d="M28 0C36 10 41 24 43 34H13C15 24 20 10 28 0Z" fill="#2EC4B6"/>
+    <circle cx="28" cy="50" r="9" fill="#7B61FF" stroke="#1F2937" stroke-width="3"/>
+    <path d="M11 66L0 90L13 84Z" fill="#FFD166"/><path d="M45 66L56 90L43 84Z" fill="#FFD166"/>
+    <path d="M18 86C18 106 28 118 28 118C28 118 38 106 38 86H18Z" fill="#FF9F43"/>
+  </g>
+  <rect x="20" y="20" width="108" height="28" rx="14" fill="rgba(255,255,255,0.2)"/>
+  <text x="74" y="38" text-anchor="middle" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#FFD166">SCIENCE</text>
+  <defs><linearGradient id="g1" x1="0" y1="0" x2="480" y2="270"><stop stop-color="#1E1B4B"/><stop offset="0.6" stop-color="#3730A3"/><stop offset="1" stop-color="#7B61FF"/></linearGradient></defs>
+</svg>

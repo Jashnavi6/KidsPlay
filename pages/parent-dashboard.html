@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parent Dashboard — KidPlay</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/images/mascot.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/parent.css" />
+  </head>
+  <body class="parent-mode" data-page="parent" data-root="../">
+    <header class="kp-header" id="kp-header"></header>
+    <main class="parent-wrap">
+      <section class="pin-gate" id="pin-gate">
+        <div class="pin-icon">🔒</div>
+        <h1>Parent Controls</h1>
+        <p>Enter your 4-digit PIN to manage screen time, bedtime hours, age filters, and blocked content.</p>
+        <span class="pin-hint">Demo Default PIN: <strong>1234</strong></span>
+        <form id="pin-form">
+          <input id="pin-input" class="pin-input" type="password" inputmode="numeric" maxlength="4" placeholder="••••" autocomplete="off" aria-label="4-digit Parent PIN" />
+          <div class="pin-error" id="pin-error"></div>
+          <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+            <a class="kp-btn kp-btn-ghost kp-btn-sm" href="../index.html">← Back to Kids</a>
+            <button type="submit" class="kp-btn kp-btn-purple kp-btn-sm">Unlock Dashboard</button>
+          </div>
+        </form>
+      </section>
+      <section id="parent-panel" style="display:none;">
+        <div class="p-header">
+          <div>
+            <h1>🛡️ Parent Dashboard</h1>
+            <p>Manage healthy viewing habits, age-appropriate filters, and safety preferences.</p>
+          </div>
+          <div class="p-header-actions">
+            <a class="kp-btn kp-btn-ghost kp-btn-sm" href="../index.html">← Back to Kids View</a>
+            <button type="button" class="kp-btn kp-btn-teal kp-btn-sm" id="p-lock-btn">🔒 Lock Zone</button>
+            <button type="button" class="kp-btn kp-btn-danger kp-btn-sm" id="p-reset-btn">Reset Demo Data</button>
+          </div>
+        </div>
+        <div class="p-kpi-grid" id="p-kpi-grid"></div>
+        <div class="p-grid">
+          <div class="p-card" style="margin-bottom:0;">
+            <h2>Weekly Screen Time</h2>
+            <p class="p-card-sub">Minutes watched over the last 7 days (* = today).</p>
+            <div class="p-chart" id="p-chart"></div>
+            <div class="p-bar-labels" id="p-chart-labels"></div>
+          </div>
+          <div class="p-card" style="margin-bottom:0;">
+            <h2>Screen Time &amp; Bedtime</h2>
+            <p class="p-card-sub">Set healthy daily limits and quiet hours.</p>
+            <div style="margin-bottom:16px;">
+              <strong style="font-size:0.94rem;">Daily Time Limit</strong>
+              <div class="p-range-wrap">
+                <input id="p-limit-range" class="p-range" type="range" min="15" max="180" step="5" value="60" />
+                <span class="p-range-val" id="p-limit-val">60 min</span>
+              </div>
+            </div>
+            <div class="p-control-row">
+              <div class="p-control-info"><strong>Bedtime Mode</strong><span>Pause video playback during quiet hours.</span></div>
+              <label class="p-switch"><input type="checkbox" id="p-bedtime-toggle" /><span class="p-slider"></span></label>
+            </div>
+            <div class="p-control-row">
+              <div class="p-control-info"><strong>Quiet Hours</strong><span>Start &amp; wake-up time</span></div>
+              <div style="display:flex;gap:8px;align-items:center;">
+                <input type="time" id="p-bedtime-start" class="kp-input" style="width:118px;padding:6px 8px;" />
+                <span style="font-weight:800;color:#64748b;">to</span>
+                <input type="time" id="p-bedtime-end" class="kp-input" style="width:118px;padding:6px 8px;" />
+              </div>
+            </div>
+            <div class="p-control-row">
+              <div class="p-control-info"><strong>Autoplay Next Episode</strong><span>Automatically move to the next safe video.</span></div>
+              <label class="p-switch"><input type="checkbox" id="p-autoplay-toggle" /><span class="p-slider"></span></label>
+            </div>
+          </div>
+        </div>
+        <div class="p-grid" style="margin-top:20px;">
+          <div class="p-card" style="margin-bottom:0;">
+            <h2>Allowed Age Groups</h2>
+            <p class="p-card-sub">Only show videos matching your child's selected age bands.</p>
+            <div class="p-age-group" id="p-age-pills"></div>
+          </div>
+          <div class="p-card" style="margin-bottom:0;">
+            <h2>Update Parent PIN</h2>
+            <p class="p-card-sub">Protect parent settings with a custom 4-digit PIN.</p>
+            <form id="p-change-pin-form" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+              <input id="p-new-pin" class="kp-input" type="password" inputmode="numeric" maxlength="4" placeholder="New 4-digit PIN" style="max-width:190px;" />
+              <button type="submit" class="kp-btn kp-btn-purple kp-btn-sm">Save PIN</button>
+            </form>
+          </div>
+        </div>
+        <div class="p-card" style="margin-top:20px;">
+          <h2>Category Filters</h2>
+          <p class="p-card-sub">Toggle topics on or off across the entire KidPlay app.</p>
+          <div id="p-cat-controls"></div>
+        </div>
+        <div class="p-card">
+          <h2>Individual Video Controls</h2>
+          <p class="p-card-sub">Block or allow specific episodes independently of category rules.</p>
+          <div class="p-table-wrap">
+            <table class="p-table">
+              <thead><tr><th>Video</th><th>Category</th><th>Age</th><th>Status</th><th>Action</th></tr></thead>
+              <tbody id="p-video-table"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="../js/videos.js"></script>
+    <script src="../js/favourites.js"></script>
+    <script src="../js/search.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

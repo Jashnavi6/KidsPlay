@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" fill="none">
+  <rect width="480" height="270" fill="url(#g9)"/>
+  <circle cx="110" cy="86" r="6" fill="#FDE68A"/><circle cx="240" cy="58" r="5" fill="#FDE68A"/>
+  <circle cx="390" cy="96" r="7" fill="#FDE68A"/><circle cx="190" cy="148" r="4" fill="#FEF08A"/>
+  <circle cx="318" cy="136" r="5" fill="#FEF08A"/>
+  <polygon points="90,220 40,220 65,120" fill="#065F46"/><polygon points="155,225 100,225 128,104" fill="#047857"/>
+  <polygon points="365,225 305,225 335,108" fill="#065F46"/><polygon points="435,220 385,220 410,126" fill="#047857"/>
+  <polygon points="240,148 175,232 305,232" fill="#FF9F43" stroke="#1F2937" stroke-width="3.5"/>
+  <polygon points="240,178 214,232 266,232" fill="#FEF3C7"/>
+  <rect x="0" y="226" width="480" height="44" fill="#064E3B"/>
+  <rect x="20" y="20" width="112" height="28" rx="14" fill="rgba(255,255,255,0.2)"/>
+  <text x="76" y="38" text-anchor="middle" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#FDE68A">STORIES</text>
+  <defs><linearGradient id="g9" x1="0" y1="0" x2="0" y2="270"><stop stop-color="#0F172A"/><stop offset="1" stop-color="#065F46"/></linearGradient></defs>
+</svg>

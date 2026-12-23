@@ -1,0 +1,60 @@
+/* ==========================================================================
+   KidPlay - Responsive Breakpoints (css/responsive.css)
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .kp-player-layout { grid-template-columns: 1fr; }
+  .kp-player-side { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .kp-hero { grid-template-columns: 1fr; padding: 26px 24px; }
+  .kp-safe-strip { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 900px) {
+  :root { --kp-sidebar-w: 76px; }
+  .kp-sidebar { padding: 16px 8px; align-items: center; }
+  .kp-nav-link { justify-content: center; padding: 12px; width: 52px; height: 52px; }
+  .kp-nav-label, .kp-nav-badge, .kp-sidebar-card { display: none; }
+  .kp-main { padding: 20px 18px 60px; }
+  .kp-learn-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 720px) {
+  .kp-header { padding: 10px 14px; height: auto; flex-wrap: wrap; gap: 10px; }
+  .kp-brand img { height: 34px; }
+  .kp-search-wrap { order: 3; flex-basis: 100%; max-width: none; }
+  .kp-time-pill span.hide-sm, .kp-parent-pill span.hide-sm { display: none; }
+  .kp-sidebar { display: none; }
+  .kp-main { padding: 16px 14px 92px; }
+
+  .kp-mobile-nav {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 90;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(12px);
+    border-top: 2px solid var(--kp-border);
+    justify-content: space-around;
+    padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+  }
+  .kp-mobile-nav a { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 0.7rem; font-weight: 800; color: var(--kp-text-muted); padding: 4px 8px; border-radius: 12px; }
+  .kp-mobile-nav a .m-icon { font-size: 1.2rem; line-height: 1.1; }
+  .kp-mobile-nav a.active { color: var(--kp-purple); background: var(--kp-surface-alt); }
+
+  .kp-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+  .kp-cat-grid { grid-template-columns: repeat(2, 1fr); }
+  .kp-player-side { grid-template-columns: 1fr; }
+  .kp-history-item { flex-direction: column; align-items: flex-start; }
+  .kp-history-thumb { width: 100%; }
+  .kp-page-head { padding: 18px; }
+  .kp-toast-stack { bottom: 76px; left: 14px; right: 14px; }
+  .kp-toast { text-align: center; }
+}
+
+@media (max-width: 440px) {
+  .kp-grid { grid-template-columns: 1fr; }
+  .kp-hero { padding: 20px 18px; }
+  .kp-hero h1 { font-size: 1.55rem; }
+}

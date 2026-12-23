@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" fill="none">
+  <rect width="480" height="270" fill="url(#g2)"/>
+  <circle cx="340" cy="88" r="50" fill="#FFD166"/>
+  <circle cx="362" cy="76" r="44" fill="#312E81"/>
+  <path d="M110 56l4 10 11 1-8 7 2 11-9-6-9 6 2-11-8-7 11-1 4-10Z" fill="#FFD166"/>
+  <path d="M210 38l3 7 8 1-6 5 2 8-7-4-7 4 2-8-6-5 8-1 3-7Z" fill="#FDE68A"/>
+  <circle cx="70" cy="110" r="3" fill="#fff"/><circle cx="255" cy="90" r="2.5" fill="#fff"/>
+  <circle cx="420" cy="145" r="3" fill="#fff"/>
+  <path d="M0 198Q110 160 220 198T480 190V270H0V198Z" fill="#4338CA"/>
+  <ellipse cx="145" cy="175" rx="68" ry="26" fill="#E0E7FF" opacity="0.92"/>
+  <circle cx="118" cy="158" r="28" fill="#E0E7FF" opacity="0.92"/>
+  <circle cx="164" cy="154" r="32" fill="#E0E7FF" opacity="0.92"/>
+  <circle cx="132" cy="164" r="3.5" fill="#1F2937"/><circle cx="152" cy="164" r="3.5" fill="#1F2937"/>
+  <path d="M137 173Q142 178 147 173" stroke="#1F2937" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="20" y="20" width="112" height="28" rx="14" fill="rgba(255,255,255,0.2)"/>
+  <text x="76" y="38" text-anchor="middle" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#FDE68A">STORIES</text>
+  <defs><linearGradient id="g2" x1="0" y1="0" x2="480" y2="270"><stop stop-color="#1E1B4B"/><stop offset="1" stop-color="#4C1D95"/></linearGradient></defs>
+</svg>

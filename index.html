@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KidPlay — Safe &amp; Fun Videos for Kids</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/images/mascot.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+  </head>
+  <body data-page="home" data-root="./">
+    <header class="kp-header" id="kp-header"></header>
+    <div class="kp-layout">
+      <aside class="kp-sidebar" id="kp-sidebar" aria-label="Main navigation"></aside>
+      <main class="kp-main">
+        <section class="kp-hero">
+          <div>
+            <span class="kp-hero-tag">✨ Featured Adventure</span>
+            <h1>Watch, Learn &amp; Play Safely!</h1>
+            <p>Explore hand-picked cartoons, bedtime stories, science rockets, and dance-along songs with zero ads and built-in parent controls.</p>
+            <div class="kp-hero-actions">
+              <a class="kp-btn kp-btn-yellow" id="kp-hero-play" href="./pages/video-player.html?id=cm-01">▶ Watch Now</a>
+              <a class="kp-btn kp-btn-ghost" href="./pages/categories.html">🧭 Browse Topics</a>
+            </div>
+          </div>
+          <div class="kp-hero-media">
+            <img src="./assets/images/hero-banner.svg" alt="Colorful rocket soaring past stars and planets" />
+          </div>
+        </section>
+
+        <section class="kp-section">
+          <div class="kp-section-head">
+            <h2 class="kp-section-title">🌈 Pick a Fun Topic</h2>
+            <a class="kp-section-link" href="./pages/categories.html">See all →</a>
+          </div>
+          <div class="kp-cat-grid" id="kp-home-categories"></div>
+        </section>
+
+        <section class="kp-section" id="kp-continue-section" style="display:none;">
+          <div class="kp-section-head">
+            <h2 class="kp-section-title">▶️ Continue Watching</h2>
+            <a class="kp-section-link" href="./pages/history.html">View history →</a>
+          </div>
+          <div class="kp-grid" id="kp-continue-grid"></div>
+        </section>
+
+        <section class="kp-section" id="kp-cocomelon-section">
+          <div class="kp-section-head">
+            <h2 class="kp-section-title">🍉 CoComelon Rhymes</h2>
+            <a class="kp-section-link" href="./pages/categories.html?cat=cocomelon">See all →</a>
+          </div>
+          <div class="kp-grid" id="kp-cocomelon-grid"></div>
+        </section>
+
+        <section class="kp-section" id="kp-telugu-section">
+          <div class="kp-section-head">
+            <h2 class="kp-section-title">🦜 Telugu Rhymes (తెలుగు పాటలు)</h2>
+            <a class="kp-section-link" href="./pages/categories.html?cat=telugu">See all →</a>
+          </div>
+          <div class="kp-grid" id="kp-telugu-grid"></div>
+        </section>
+        <section class="kp-section" id="kp-english-section">
+          <div class="kp-section-head">
+            <h2 class="kp-section-title">🎶 English Rhymes</h2>
+            <a class="kp-section-link" href="./pages/categories.html?cat=english">See all →</a>
+          </div>
+          <div class="kp-grid" id="kp-english-grid"></div>
+        </section>
+
+        <section class="kp-section">
+          <div class="kp-section-head">
+            <h2 class="kp-section-title">🔥 Popular for Kids</h2>
+            <div class="kp-chip-row">
+              <button type="button" class="kp-chip active" data-home-age="all">All Ages</button>
+              <button type="button" class="kp-chip" data-home-age="3-5">Ages 3–5</button>
+              <button type="button" class="kp-chip" data-home-age="6-8">Ages 6–8</button>
+              <button type="button" class="kp-chip" data-home-age="9-12">Ages 9–12</button>
+            </div>
+          </div>
+          <div class="kp-grid" id="kp-trending-grid"></div>
+        </section>
+
+        <section class="kp-safe-strip" aria-label="KidPlay safety highlights">
+          <div class="kp-safe-item"><span class="emoji">🛡️</span><div><h4>100% Kid-Safe</h4><p>Curated learning &amp; play videos with no scary surprises.</p></div></div>
+          <div class="kp-safe-item"><span class="emoji">⏱️</span><div><h4>Healthy Screen Timer</h4><p>Gentle daily limits and cozy bedtime wind-down mode.</p></div></div>
+          <div class="kp-safe-item"><span class="emoji">🧠</span><div><h4>Learn as You Watch</h4><p>Fun facts and quick brain quizzes inside every video!</p></div></div>
+        </section>
+        <footer class="kp-footer">Made with 💛 for curious kids &amp; happy parents • KidPlay</footer>
+      </main>
+    </div>
+    <nav class="kp-mobile-nav" id="kp-mobile-nav" aria-label="Mobile navigation"></nav>
+    <script src="./js/videos.js"></script>
+    <script src="./js/favourites.js"></script>
+    <script src="./js/search.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

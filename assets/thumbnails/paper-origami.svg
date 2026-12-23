@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" fill="none">
+  <rect width="480" height="270" fill="#E0F2FE"/>
+  <g transform="translate(105 90)">
+    <polygon points="0,95 65,95 140,95 110,136 30,136" fill="#FF6B6B" stroke="#1F2937" stroke-width="3.5"/>
+    <polygon points="68,14 26,95 68,95" fill="#FFFFFF" stroke="#1F2937" stroke-width="3.5"/>
+    <polygon points="68,14 114,95 68,95" fill="#FFD166" stroke="#1F2937" stroke-width="3.5"/>
+  </g>
+  <g transform="translate(275 56)">
+    <polygon points="0,78 58,42 126,64 62,102" fill="#7B61FF" stroke="#1F2937" stroke-width="3.5"/>
+    <polygon points="58,42 94,0 112,56" fill="#A78BFA" stroke="#1F2937" stroke-width="3.5"/>
+    <polygon points="0,78 36,120 62,102" fill="#5B21B6" stroke="#1F2937" stroke-width="3.5"/>
+  </g>
+  <rect x="20" y="20" width="122" height="28" rx="14" fill="#7B61FF"/>
+  <text x="81" y="38" text-anchor="middle" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#FFF">ART &amp; CRAFTS</text>
+</svg>

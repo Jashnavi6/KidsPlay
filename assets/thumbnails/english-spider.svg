@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" fill="none">
+  <rect width="480" height="270" fill="url(#sp1)"/>
+  <line x1="240" y1="0" x2="240" y2="128" stroke="#E2E8F0" stroke-width="4"/>
+  <!-- Smiling friendly spider -->
+  <g transform="translate(240 144)">
+    <path d="M-24 -8Q-64 -32 -76 8M-24 6Q-66 4 -78 36M24 -8Q64 -32 76 8M24 6Q66 4 78 36" stroke="#1F2937" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="34" fill="#7B61FF" stroke="#1F2937" stroke-width="4"/>
+    <circle cx="-11" cy="-6" r="6" fill="#FFFFFF"/><circle cx="-11" cy="-6" r="2.5" fill="#1F2937"/>
+    <circle cx="11" cy="-6" r="6" fill="#FFFFFF"/><circle cx="11" cy="-6" r="2.5" fill="#1F2937"/>
+    <path d="M-12 12Q0 22 12 12" stroke="#FFD166" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <rect x="20" y="18" width="144" height="28" rx="14" fill="#7C3AED"/>
+  <text x="92" y="36" text-anchor="middle" font-family="Nunito,sans-serif" font-size="12" font-weight="800" fill="#FFF">ENGLISH RHYMES</text>
+  <defs><linearGradient id="sp1" x1="0" y1="0" x2="480" y2="270"><stop stop-color="#0EA5E9"/><stop offset="1" stop-color="#6366F1"/></linearGradient></defs>
+</svg>
